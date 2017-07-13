@@ -6,7 +6,7 @@ Welcome to the exp1part3group1 wiki!
 * テスト用サーバー使い方   
 　* 必要なもの   
 　　sawada branchにあるserver.php   
-　 sawada branchにあるvenderフォルダの中身階層構造そのままで全て   
+　 sawada branchにあるvendorフォルダの中身階層構造そのままで全て   
 　* 実行の仕方   
 　　1. phpコマンドを使って、server.phpを実行   
 　　2. webSocketのクライアント用ページをブラウザで読み込み  
